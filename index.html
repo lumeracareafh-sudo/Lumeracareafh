@@ -1914,6 +1914,38 @@
     </div>
   </section>
 
+
+  <!-- ============ CHRISTMAS AT LUMERACARE (shows Nov 25 - Jan 6) ============ -->
+  <section class="xmas-section" id="christmas" hidden>
+    <div class="section-label" style="text-align:center;">Christmas at LumeraCare</div>
+    <h2 class="section-title" style="text-align:center;">The Tree Is Up &amp;<br>Home Is Glowing</h2>
+    <p class="xmas-intro">Warm lights, velvet ribbons, and the people who make LumeraCare feel like family. From our home to yours, Merry Christmas.</p>
+    <div class="xmas-grid">
+      <div class="xmas-item"><img loading="lazy" decoding="async" src="christmas-tree.jpg" alt="LumeraCare's lit Christmas tree with velvet bows and ornaments" style="object-position:center 40%;" /></div>
+      <div class="xmas-item"><img loading="lazy" decoding="async" src="christmas-family.jpg" alt="Celebrating Christmas by the tree at LumeraCare" style="object-position:center 20%;" /></div>
+      <div class="xmas-item"><img loading="lazy" decoding="async" src="christmas-tree-caregiver.jpg" alt="Standing by the decorated Christmas tree at LumeraCare" style="object-position:center 15%;" /></div>
+    </div>
+    <p class="xmas-verse">&ldquo;The light shines in the darkness.&rdquo;<span>John 1:5 &middot; Light. Care. Home.</span></p>
+  </section>
+
+
+  <!-- ============ LIFE AT LUMERACARE (residents) ============ -->
+  <section class="life-section" id="life">
+    <div class="life-inner">
+      <div class="life-text">
+        <div class="section-label">Life at LumeraCare</div>
+        <h2 class="section-title">More Than Care.<br>Real Connection.</h2>
+        <p>Every day here is built around the people who live with us: shared smiles, quiet moments on the couch, and caregivers who know each resident by heart. This is what home feels like.</p>
+        <a href="#contact" class="btn btn-outline btn-tour" style="margin-top:1.75rem;display:inline-block;">Come Meet Our Family</a>
+      </div>
+      <div class="life-photos">
+        <figure><img loading="lazy" decoding="async" src="life-together-1.jpg" alt="A LumeraCare caregiver and resident smiling together in the living room" /></figure>
+        <figure><img loading="lazy" decoding="async" src="life-together-2.jpg" alt="A caregiver and resident sharing a happy moment at LumeraCare" style="object-position:35% center;" /></figure>
+        <figure><img loading="lazy" decoding="async" src="christmas-selfie.jpg" alt="Owner and a resident smiling together by the Christmas tree" style="object-position:center 68%;" /></figure>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ WHY CHOOSE US ============ -->
   <section class="why">
     <div class="container">
@@ -2472,6 +2504,152 @@
     });
   </script>
 
+
+<!-- ===== LumeraCare Christmas Decorations (paste just before </body>) =====
+     - Twinkling string of lights across the top of the screen
+     - Soft, light snowfall
+     - Small Christmas tree card in the bottom-left with a greeting (visitors can close it)
+     - Turns itself off automatically after January 6, so you don't have to remember to remove it
+     - Respects visitors who have "reduce motion" turned on (no snow or twinkling for them)
+-->
+<style>
+  .lc-xmas-lights{position:fixed;top:0;left:0;right:0;height:22px;z-index:10001;pointer-events:none;
+    display:flex;justify-content:space-around;align-items:flex-start;padding:0 6px}
+  .lc-xmas-lights.lc-hang{position:absolute;top:calc(100% - 8px);height:32px;z-index:3;padding:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2264%22%20height%3D%2220%22%20viewBox%3D%220%200%2064%2020%22%3E%3Cg%20stroke-linecap%3D%22round%22%20stroke-width%3D%222.2%22%3E%3Cpath%20d%3D%22M0%208%20Q32%2013%2064%208%22%20stroke%3D%22%233E4F22%22%20fill%3D%22none%22%20stroke-width%3D%225%22/%3E%3Cline%20x1%3D%222.0%22%20y1%3D%228.2%22%20x2%3D%22-2.5%22%20y2%3D%223.3%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%222.0%22%20y1%3D%228.2%22%20x2%3D%225.7%22%20y2%3D%223.5%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%222.0%22%20y1%3D%228.2%22%20x2%3D%22-1.7%22%20y2%3D%2213.4%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%222.0%22%20y1%3D%228.2%22%20x2%3D%225.0%22%20y2%3D%2214.9%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%222.0%22%20y1%3D%228.2%22%20x2%3D%221.5%22%20y2%3D%221.7%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%228.7%22%20x2%3D%223.0%22%20y2%3D%223.7%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%228.7%22%20x2%3D%2210.7%22%20y2%3D%223.7%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%228.7%22%20x2%3D%222.3%22%20y2%3D%2214.0%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%228.7%22%20x2%3D%2210.3%22%20y2%3D%2215.5%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%226.0%22%20y1%3D%228.7%22%20x2%3D%226.0%22%20y2%3D%223.2%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2210.0%22%20y1%3D%229.2%22%20x2%3D%226.3%22%20y2%3D%223.3%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2210.0%22%20y1%3D%229.2%22%20x2%3D%2214.5%22%20y2%3D%224.4%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2210.0%22%20y1%3D%229.2%22%20x2%3D%225.6%22%20y2%3D%2214.2%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2210.0%22%20y1%3D%229.2%22%20x2%3D%2214.7%22%20y2%3D%2215.1%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2210.0%22%20y1%3D%229.2%22%20x2%3D%2210.4%22%20y2%3D%223.9%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2214.0%22%20y1%3D%229.6%22%20x2%3D%2210.4%22%20y2%3D%225.4%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2214.0%22%20y1%3D%229.6%22%20x2%3D%2217.8%22%20y2%3D%225.2%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2214.0%22%20y1%3D%229.6%22%20x2%3D%229.9%22%20y2%3D%2216.5%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2214.0%22%20y1%3D%229.6%22%20x2%3D%2218.8%22%20y2%3D%2214.8%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2214.0%22%20y1%3D%229.6%22%20x2%3D%2213.3%22%20y2%3D%223.0%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2218.0%22%20y1%3D%229.9%22%20x2%3D%2214.9%22%20y2%3D%224.8%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2218.0%22%20y1%3D%229.9%22%20x2%3D%2222.3%22%20y2%3D%224.5%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2218.0%22%20y1%3D%229.9%22%20x2%3D%2214.0%22%20y2%3D%2215.7%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2218.0%22%20y1%3D%229.9%22%20x2%3D%2221.7%22%20y2%3D%2216.1%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2218.0%22%20y1%3D%229.9%22%20x2%3D%2218.2%22%20y2%3D%224.7%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2222.0%22%20y1%3D%2210.2%22%20x2%3D%2218.4%22%20y2%3D%226.1%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2222.0%22%20y1%3D%2210.2%22%20x2%3D%2226.7%22%20y2%3D%226.2%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2222.0%22%20y1%3D%2210.2%22%20x2%3D%2218.3%22%20y2%3D%2215.5%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2222.0%22%20y1%3D%2210.2%22%20x2%3D%2226.7%22%20y2%3D%2217.1%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2222.0%22%20y1%3D%2210.2%22%20x2%3D%2222.8%22%20y2%3D%224.3%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2226.0%22%20y1%3D%2210.4%22%20x2%3D%2222.4%22%20y2%3D%224.8%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2226.0%22%20y1%3D%2210.4%22%20x2%3D%2230.7%22%20y2%3D%225.5%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2226.0%22%20y1%3D%2210.4%22%20x2%3D%2221.6%22%20y2%3D%2215.5%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2226.0%22%20y1%3D%2210.4%22%20x2%3D%2230.7%22%20y2%3D%2217.4%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2226.0%22%20y1%3D%2210.4%22%20x2%3D%2225.2%22%20y2%3D%225.0%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2230.0%22%20y1%3D%2210.5%22%20x2%3D%2225.8%22%20y2%3D%224.8%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2230.0%22%20y1%3D%2210.5%22%20x2%3D%2233.6%22%20y2%3D%226.0%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2230.0%22%20y1%3D%2210.5%22%20x2%3D%2226.7%22%20y2%3D%2215.6%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2230.0%22%20y1%3D%2210.5%22%20x2%3D%2234.2%22%20y2%3D%2215.6%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2230.0%22%20y1%3D%2210.5%22%20x2%3D%2230.4%22%20y2%3D%224.1%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2234.0%22%20y1%3D%2210.5%22%20x2%3D%2230.8%22%20y2%3D%226.4%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2234.0%22%20y1%3D%2210.5%22%20x2%3D%2238.0%22%20y2%3D%226.5%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2234.0%22%20y1%3D%2210.5%22%20x2%3D%2229.6%22%20y2%3D%2215.6%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2234.0%22%20y1%3D%2210.5%22%20x2%3D%2238.2%22%20y2%3D%2215.6%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2234.0%22%20y1%3D%2210.5%22%20x2%3D%2233.4%22%20y2%3D%224.3%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2238.0%22%20y1%3D%2210.4%22%20x2%3D%2234.2%22%20y2%3D%224.7%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2238.0%22%20y1%3D%2210.4%22%20x2%3D%2241.1%22%20y2%3D%226.1%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2238.0%22%20y1%3D%2210.4%22%20x2%3D%2233.6%22%20y2%3D%2217.3%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2238.0%22%20y1%3D%2210.4%22%20x2%3D%2242.8%22%20y2%3D%2216.1%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2238.0%22%20y1%3D%2210.4%22%20x2%3D%2237.9%22%20y2%3D%224.4%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2242.0%22%20y1%3D%2210.2%22%20x2%3D%2238.3%22%20y2%3D%225.4%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2242.0%22%20y1%3D%2210.2%22%20x2%3D%2246.1%22%20y2%3D%225.4%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2242.0%22%20y1%3D%2210.2%22%20x2%3D%2238.9%22%20y2%3D%2216.2%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2242.0%22%20y1%3D%2210.2%22%20x2%3D%2245.9%22%20y2%3D%2216.6%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2242.0%22%20y1%3D%2210.2%22%20x2%3D%2241.5%22%20y2%3D%223.8%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%229.9%22%20x2%3D%2243.0%22%20y2%3D%225.0%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%229.9%22%20x2%3D%2250.1%22%20y2%3D%224.0%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%229.9%22%20x2%3D%2241.8%22%20y2%3D%2216.1%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%229.9%22%20x2%3D%2249.0%22%20y2%3D%2216.2%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%229.9%22%20x2%3D%2246.3%22%20y2%3D%223.1%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2250.0%22%20y1%3D%229.6%22%20x2%3D%2246.3%22%20y2%3D%224.5%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2250.0%22%20y1%3D%229.6%22%20x2%3D%2254.4%22%20y2%3D%224.3%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2250.0%22%20y1%3D%229.6%22%20x2%3D%2246.4%22%20y2%3D%2216.1%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2250.0%22%20y1%3D%229.6%22%20x2%3D%2253.0%22%20y2%3D%2214.7%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2250.0%22%20y1%3D%229.6%22%20x2%3D%2250.4%22%20y2%3D%224.5%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2254.0%22%20y1%3D%229.2%22%20x2%3D%2249.5%22%20y2%3D%224.1%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2254.0%22%20y1%3D%229.2%22%20x2%3D%2258.2%22%20y2%3D%223.8%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2254.0%22%20y1%3D%229.2%22%20x2%3D%2249.7%22%20y2%3D%2214.8%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2254.0%22%20y1%3D%229.2%22%20x2%3D%2257.7%22%20y2%3D%2215.4%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2254.0%22%20y1%3D%229.2%22%20x2%3D%2253.6%22%20y2%3D%222.9%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2258.0%22%20y1%3D%228.7%22%20x2%3D%2254.5%22%20y2%3D%222.8%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2258.0%22%20y1%3D%228.7%22%20x2%3D%2262.1%22%20y2%3D%224.2%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2258.0%22%20y1%3D%228.7%22%20x2%3D%2253.6%22%20y2%3D%2214.2%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2258.0%22%20y1%3D%228.7%22%20x2%3D%2262.6%22%20y2%3D%2214.2%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2258.0%22%20y1%3D%228.7%22%20x2%3D%2257.4%22%20y2%3D%222.6%22%20stroke%3D%22%236B7F3A%22/%3E%3Cline%20x1%3D%2262.0%22%20y1%3D%228.2%22%20x2%3D%2258.4%22%20y2%3D%222.4%22%20stroke%3D%22%234D5F2A%22/%3E%3Cline%20x1%3D%2262.0%22%20y1%3D%228.2%22%20x2%3D%2265.6%22%20y2%3D%222.9%22%20stroke%3D%22%235E7232%22/%3E%3Cline%20x1%3D%2262.0%22%20y1%3D%228.2%22%20x2%3D%2258.7%22%20y2%3D%2214.1%22%20stroke%3D%22%2356692F%22/%3E%3Cline%20x1%3D%2262.0%22%20y1%3D%228.2%22%20x2%3D%2266.7%22%20y2%3D%2213.6%22%20stroke%3D%22%233E4F22%22/%3E%3Cline%20x1%3D%2262.0%22%20y1%3D%228.2%22%20x2%3D%2261.7%22%20y2%3D%222.5%22%20stroke%3D%22%236B7F3A%22/%3E%3C/g%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2212%22%20r%3D%222.4%22%20fill%3D%22%23B3262B%22/%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%2213.5%22%20r%3D%222.1%22%20fill%3D%22%23C83A3A%22/%3E%3Ccircle%20cx%3D%2246%22%20cy%3D%2211%22%20r%3D%222.4%22%20fill%3D%22%23B3262B%22/%3E%3Ccircle%20cx%3D%2243%22%20cy%3D%2213%22%20r%3D%222%22%20fill%3D%22%23C83A3A%22/%3E%3C/svg%3E") repeat-x top left/64px 20px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.15))}
+  .lc-xmas-lights.lc-hang::before{display:none}
+  .lc-bow{position:absolute;top:-10px;width:52px;height:60px;z-index:2;filter:drop-shadow(0 3px 3px rgba(0,0,0,.25))}
+  .lc-bow svg{width:100%;height:100%;display:block}
+  .lc-bow.left{left:4px}.lc-bow.right{right:4px}
+  @media (max-width:768px){.lc-bow{width:32px;height:37px;top:-4px}}
+  .lc-xmas-lights.lc-hang span{top:12px}
+  .lc-xmas-msg{display:flex;align-items:center;gap:.45rem;color:var(--gold-light);font-weight:600;white-space:nowrap}
+  .lc-xmas-msg .short{display:none}
+  @media (max-width:768px){.nav-announcement.lc-has-msg{justify-content:space-between!important}.lc-xmas-msg .long{display:none}.lc-xmas-msg .short{display:inline}}
+  .lc-xmas-lights::before{content:"";position:absolute;top:4px;left:0;right:0;height:2px;background:#2f3a1a;opacity:.55}
+  .lc-xmas-lights span{position:relative;top:4px;width:9px;height:14px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;
+    animation:lcTwinkle 1.6s ease-in-out infinite}
+  .lc-xmas-lights span::before{content:"";position:absolute;top:-3px;left:2px;width:5px;height:4px;background:#3a3a3a;border-radius:1px}
+  .lc-xmas-lights span:nth-child(4n+1){background:#d64545;color:#d64545}
+  .lc-xmas-lights span:nth-child(4n+2){background:#f2c14e;color:#f2c14e;animation-delay:.4s}
+  .lc-xmas-lights span:nth-child(4n+3){background:#4D8F4A;color:#4D8F4A;animation-delay:.8s}
+  .lc-xmas-lights span:nth-child(4n+4){background:#ffffff;color:#ffffff;animation-delay:1.2s}
+  @keyframes lcTwinkle{0%,100%{opacity:1;box-shadow:0 2px 10px 2px currentColor}50%{opacity:.45;box-shadow:none}}
+
+  .lc-snow{position:fixed;inset:0;z-index:9997;pointer-events:none;overflow:hidden}
+  .lc-snow i{position:absolute;top:-12px;color:#fff;text-shadow:0 0 3px rgba(0,0,0,.25);font-style:normal;
+    animation:lcFall linear infinite;user-select:none}
+  @keyframes lcFall{to{transform:translateY(105vh) translateX(30px) rotate(200deg)}}
+
+  .lc-tree-card{position:fixed;left:18px;bottom:18px;z-index:9999;display:flex;align-items:center;gap:12px;
+    background:#fffdf7;border:1px solid #e6dcc4;border-radius:14px;padding:12px 34px 12px 14px;
+    box-shadow:0 8px 24px rgba(0,0,0,.15);font-family:inherit;max-width:280px;animation:lcPop .6s ease-out}
+  @keyframes lcPop{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+  .lc-tree-card p{margin:0;color:#2f3a1a;font-size:14px;line-height:1.35}
+  .lc-tree-card strong{display:block;color:#4D5F2A;font-size:16px;margin-bottom:2px}
+  .lc-tree-card button{position:absolute;top:6px;right:8px;border:0;background:none;font-size:16px;
+    color:#7a7a7a;cursor:pointer;line-height:1}
+  .lc-tree{position:relative;width:46px;height:62px;flex:none}
+  .lc-tree .star{position:absolute;top:-4px;left:50%;transform:translateX(-50%);color:#f2c14e;font-size:16px;
+    text-shadow:0 0 8px #f2c14e;animation:lcTwinkle 2s ease-in-out infinite}
+  .lc-tree .t{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;
+    border-left:solid transparent;border-right:solid transparent;border-bottom:solid #4D5F2A}
+  .lc-tree .t1{top:8px;border-width:0 12px 16px}
+  .lc-tree .t2{top:18px;border-width:0 17px 20px;border-bottom-color:#56692f}
+  .lc-tree .t3{top:30px;border-width:0 23px 24px;border-bottom-color:#4D5F2A}
+  .lc-tree .trunk{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:9px;height:9px;background:#7a4e2d;border-radius:2px}
+  .lc-tree .o{position:absolute;width:6px;height:6px;border-radius:50%;animation:lcTwinkle 1.8s infinite}
+  @media (max-width:600px){.lc-tree-card{left:10px;right:10px;bottom:10px;max-width:none}}
+  @media (prefers-reduced-motion:reduce){.lc-snow{display:none}.lc-xmas-lights span,.lc-tree .o,.lc-tree .star{animation:none}}
+
+  .xmas-section{padding:5rem 0;background:linear-gradient(180deg,var(--ivory) 0%,var(--cream) 100%);position:relative;overflow:hidden}
+  .xmas-section[hidden]{display:none}
+  .xmas-section .section-label{color:#8B2E2E}
+  .xmas-intro{max-width:620px;margin:1rem auto 2.5rem;text-align:center;color:var(--text-mid);font-size:1.05rem;line-height:1.7}
+  .xmas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1180px;margin:0 auto;padding:0 2rem}
+  .xmas-item{border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-md);position:relative;background:var(--beige);aspect-ratio:3/4}
+  .xmas-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;display:block}
+  .xmas-item:hover img{transform:scale(1.04)}
+  .xmas-verse{text-align:center;margin-top:2.5rem;font-family:var(--font-serif);font-style:italic;font-size:1.35rem;color:var(--green-deep)}
+  .xmas-verse span{display:block;font-family:var(--font-sans);font-style:normal;font-size:.85rem;color:var(--text-light);margin-top:.35rem}
+  @media (max-width:700px){.xmas-grid{grid-template-columns:1fr;max-width:420px}}
+
+  .life-section{padding:5rem 0;background:var(--white)}
+  .life-inner{max-width:1180px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:1fr 1.6fr;gap:3rem;align-items:center}
+  .life-text p{color:var(--text-mid);line-height:1.75;font-size:1.05rem;margin-top:1rem}
+  .life-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .life-photos figure{margin:0;border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-md);aspect-ratio:3/4}
+  .life-photos figure:nth-child(2){margin-top:2.5rem}
+  .life-photos img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+  .life-photos figure:hover img{transform:scale(1.04)}
+  @media (max-width:900px){.life-inner{grid-template-columns:1fr;gap:2rem}.life-text{text-align:center}}
+  @media (max-width:600px){.life-photos{grid-template-columns:1fr 1fr}.life-photos figure:nth-child(2){margin-top:0}.life-photos figure:nth-child(3){grid-column:span 2;aspect-ratio:4/5}}
+</style>
+<script>
+(function(){
+  var now = new Date(), m = now.getMonth(), d = now.getDate();
+  // Show from Nov 25 through Jan 6
+  var inSeason = (m === 10 && d >= 25) || m === 11 || (m === 0 && d <= 6);
+  if (!inSeason) return;
+  var xs = document.getElementById('christmas'); if (xs) xs.hidden = false;
+
+  var ann = document.querySelector('.nav-announcement'), phone = ann && ann.querySelector('.ann-phone');
+  if (ann && phone) {
+    var msg = document.createElement('span');
+    msg.className = 'lc-xmas-msg';
+    msg.innerHTML = '<span aria-hidden="true">&#127876;</span><span class="long">Merry Christmas &amp; a blessed New Year from our home to yours</span><span class="short">Merry Christmas!</span>';
+    ann.insertBefore(msg, phone); ann.classList.add('lc-has-msg');
+  }
+  // String of lights
+  var lights = document.createElement('div');
+  lights.className = 'lc-xmas-lights';
+  var count = Math.max(14, Math.floor(window.innerWidth / 38));
+  for (var i = 0; i < count; i++) lights.appendChild(document.createElement('span'));
+  ['left','right'].forEach(function(side){ var b=document.createElement('div'); b.className='lc-bow '+side; b.innerHTML='<svg viewBox="0 0 64 74" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="lcv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B0303A"/><stop offset="1" stop-color="#7A1820"/></linearGradient></defs><path d="M30 22 C18 6 2 8 4 20 C6 30 20 28 30 24Z" fill="url(#lcv)"/><path d="M34 22 C46 6 62 8 60 20 C58 30 44 28 34 24Z" fill="url(#lcv)"/><path d="M12 18 C16 14 22 16 26 21" stroke="#C9545C" stroke-width="1.6" fill="none" opacity=".7"/><path d="M52 18 C48 14 42 16 38 21" stroke="#C9545C" stroke-width="1.6" fill="none" opacity=".7"/><path d="M29 26 C24 40 20 54 12 72 L20 70 L24 74 C30 56 32 42 32 28Z" fill="#8E1D26"/><path d="M35 26 C40 40 44 54 52 72 L44 70 L40 74 C34 56 32 42 32 28Z" fill="#7A1820"/><ellipse cx="32" cy="23" rx="6" ry="5.5" fill="#9E2530"/><ellipse cx="30.5" cy="21.5" rx="2.2" ry="1.6" fill="#D46A70" opacity=".6"/></svg>'; lights.appendChild(b); });
+  var annBar = document.querySelector('.nav-announcement');
+  if (annBar) { annBar.style.position = 'relative'; lights.classList.add('lc-hang'); annBar.appendChild(lights); } else { document.body.appendChild(lights); }
+
+  // Gentle snow
+  var snow = document.createElement('div');
+  snow.className = 'lc-snow';
+  var flakes = window.innerWidth < 600 ? 18 : 35;
+  for (var j = 0; j < flakes; j++) {
+    var f = document.createElement('i');
+    f.textContent = Math.random() > .5 ? '❄' : '•';
+    f.style.left = (Math.random() * 100) + 'vw';
+    f.style.fontSize = (8 + Math.random() * 10) + 'px';
+    f.style.opacity = (0.4 + Math.random() * 0.5).toFixed(2);
+    f.style.animationDuration = (9 + Math.random() * 10) + 's';
+    f.style.animationDelay = (-Math.random() * 18) + 's';
+    snow.appendChild(f);
+  }
+  document.body.appendChild(snow);
+
+  // Tree greeting card (stays closed for the visit once dismissed)
+  var closed = false;
+  try { closed = sessionStorage.getItem('lcXmasClosed') === '1'; } catch(e) {}
+  if (!closed) {
+    var card = document.createElement('div');
+    card.className = 'lc-tree-card';
+    card.setAttribute('role', 'note');
+    card.innerHTML =
+      '<div class="lc-tree" aria-hidden="true"><span class="star">★</span>' +
+      '<span class="t t1"></span><span class="t t2"></span><span class="t t3"></span><span class="trunk"></span>' +
+      '<span class="o" style="top:24px;left:20px;background:#d64545"></span>' +
+      '<span class="o" style="top:34px;left:14px;background:#f2c14e;animation-delay:.5s"></span>' +
+      '<span class="o" style="top:38px;left:28px;background:#fff;animation-delay:1s"></span>' +
+      '<span class="o" style="top:48px;left:10px;background:#d64545;animation-delay:.3s"></span>' +
+      '<span class="o" style="top:47px;left:32px;background:#f2c14e;animation-delay:1.3s"></span></div>' +
+      '<p><strong>Merry Christmas!</strong>Warm wishes from all of us at LumeraCare AFH. <a href="#christmas" style="color:#4D5F2A;font-weight:600;">See our tree &rarr;</a></p>' +
+      '<button type="button" aria-label="Close holiday message">✕</button>';
+    card.querySelector('button').onclick = function(){
+      card.remove();
+      try { sessionStorage.setItem('lcXmasClosed', '1'); } catch(e) {}
+    };
+    document.body.appendChild(card);
+  }
+})();
+</script>
+<!-- ===== End Christmas Decorations ===== -->
 
 </body>
 </html>
