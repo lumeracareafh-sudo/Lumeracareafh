@@ -73,12 +73,12 @@
   ]
 }
   </script>
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico?v=3" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=3" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=3" />
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png?v=3" />
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -117,6 +117,125 @@
     ======================================== */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; overflow-x: hidden; }
+    html { scroll-padding-top: 115px; }
+    @media (min-width: 901px) {
+      .spec-section { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+      .spec-head { margin-bottom: 1.5rem !important; }
+      .spec-head .section-title { margin-bottom: .4rem; }
+      .spec-intro { max-width: none !important; }
+      .spec-img { aspect-ratio: auto !important; height: clamp(140px, calc(100vh - 535px), 300px); }
+      body .spec-head .section-title { font-size: clamp(2rem, 3vw, 2.6rem); }
+      .spec-body h3 { margin-bottom: .4rem !important; }
+      .spec-body p { line-height: 1.55 !important; }
+      .spec-img img { object-position: center 30% !important; }
+      .spec-body { padding: 1.1rem 1.4rem 1.25rem !important; }
+      .why { padding: 2rem 0 !important; }
+      body .why-inner { gap: 3rem; grid-template-columns: 1.25fr 1fr; }
+      body .why-content .section-title { font-size: clamp(2rem, 3vw, 2.6rem); margin-bottom: .5rem; }
+      body .why-intro { font-size: 1rem; line-height: 1.65; margin: .5rem 0 1.25rem; }
+      body .why-points { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem 1.5rem; }
+      body .why-point { gap: .75rem; }
+      body .why-point-icon { width: 38px; height: 38px; }
+      body .why-point-text p { font-size: .83rem; line-height: 1.5; }
+      body .why-img-frame { aspect-ratio: auto; height: clamp(320px, calc(100vh - 215px), 640px); }
+      body .why-quote { max-width: 230px; padding: 1rem 1.25rem; bottom: 1.25rem; }
+      body .why-quote-text { font-size: .92rem; }
+      body .why-point-text p { font-size: .8rem; }
+      .about { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+      .gallery-strip { padding-top: 1.75rem !important; padding-bottom: 1.75rem !important; }
+      body section.testimonials { padding-top: 1.5rem !important; padding-bottom: 1.5rem !important; }
+      body section.gallery-strip, body section.about { padding-top: 1.75rem !important; padding-bottom: 1.75rem !important; }
+      body .reviews-track .testi-card { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 1rem; grid-template-rows: auto 1fr auto; }
+      body .reviews-track .testi-card .testi-text { align-self: start; }
+      body .reviews-track .testi-role { white-space: nowrap; }
+      body .reviews-track .testi-card > .testi-stars, body .reviews-track .testi-card > .testi-text { grid-column: 1 / -1; }
+      body .reviews-track .testi-card .testi-link { border: 0 !important; margin: 0 !important; padding: 0 !important; white-space: nowrap; font-size: .78rem; }
+      body .testimonials-header { margin-bottom: 1rem; }
+      body section.services { padding-top: 1.75rem !important; padding-bottom: 1.75rem !important; }
+      body .services-header { margin-bottom: 1.5rem; }
+      body .services-header .section-title { font-size: clamp(2rem, 3vw, 2.7rem); margin-bottom: .6rem; }
+      body .services-header .section-title br { display: none; }
+      body .services-header .section-body { font-size: 1rem; line-height: 1.65; max-width: 760px; }
+      body .svc-plus-grid { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+      body .svc-plus-item { flex-direction: column; gap: .8rem; padding: 1.4rem 1.5rem; border: 1px solid var(--beige); border-radius: var(--radius-md); background: var(--white) !important; box-shadow: var(--shadow-sm); transition: transform .25s, box-shadow .25s; }
+      body .svc-plus-item:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+      body .svc-plus-text h3 { font-size: 1.02rem; margin-bottom: .35rem; }
+      body .svc-plus-text p { font-size: .9rem; line-height: 1.6; }
+      body .svc-icon { width: 40px; height: 40px; }
+      body .testimonials-header .section-title { font-size: clamp(2rem, 3vw, 2.7rem); margin-bottom: .75rem; }
+      body .testimonials-header .section-title br { display: none; }
+      body .reviews-summary { margin-top: 0 !important; padding-top: .45rem !important; padding-bottom: .45rem !important; }
+      body .testi-card { padding: 1.4rem 1.6rem !important; }
+      body .testi-stars { margin-bottom: .6rem; }
+      body .testi-text { font-size: .98rem; line-height: 1.6; margin-bottom: 1rem; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+      body .reviews-nav { margin-top: .6rem !important; }
+      body .reviews-actions { margin-top: -50px !important; justify-content: space-between !important; pointer-events: none; }
+      body .reviews-actions .btn { pointer-events: auto; padding: .75rem 1.4rem; font-size: .85rem; }
+      body .gallery-strip-label { margin-bottom: 1.25rem; }
+      body .gallery-strip-label .section-title { font-size: clamp(2rem, 3vw, 2.7rem); margin-bottom: 0; }
+      body .gallery-strip-label .section-title br { display: none; }
+      body .gallery-grid { grid-template-columns: repeat(5, 1fr); grid-auto-rows: clamp(120px, calc((100vh - 400px) / 2), 300px); gap: .85rem; max-width: 1240px; padding: 0 2rem; }
+      body .gallery-item { aspect-ratio: auto !important; }
+      body .gallery-item:first-child { grid-column: span 2; grid-row: span 2; }
+      body .gallery-strip > div[style*="margin-top:2.5rem"] { margin-top: 1.25rem !important; }
+      body .about-inner { grid-template-columns: 1.05fr 1fr; gap: 3.5rem; }
+      body .about-image-stack { padding-bottom: 2rem !important; padding-right: 1.5rem !important; }
+      body .about-img-main { aspect-ratio: auto; height: clamp(300px, calc(100vh - 230px), 560px); }
+      body .about-img-accent { width: 46%; }
+      body .about-content .section-title { font-size: clamp(2rem, 3vw, 2.7rem); margin-bottom: .75rem; }
+      body .about-content .section-body { font-size: 1rem; line-height: 1.7; }
+      body .about-list { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem 1.25rem; margin: 1.25rem 0 1.5rem; }
+      body .about-list li { font-size: .92rem; align-items: center; }
+      #contact { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+      #contact .contact-grid { gap: 3rem !important; align-items: center !important; }
+      body #contact .section-title { font-size: clamp(2rem, 3vw, 2.6rem); }
+      #contact .cta-sub { margin-bottom: 1.25rem !important; }
+      #contact .cta-btns { flex-direction: row !important; flex-wrap: wrap; margin-bottom: 1.25rem !important; }
+      .cform-card { padding: 1.15rem 1.6rem !important; }
+      .cform-card h3 { margin-bottom: .15rem !important; }
+      .cform-card h3 { font-size: 1.4rem !important; }
+      .cform-card > p { margin-bottom: .7rem !important; }
+      .cform { display: grid !important; grid-template-columns: 1fr 1fr; gap: .6rem 1rem !important; }
+      .cform > * { grid-column: span 2; }
+      .cform > div:nth-child(2), .cform > div:nth-child(3) { grid-column: span 1; }
+      .cform label { margin-bottom: .25rem !important; }
+      .cform input, .cform select, .cform textarea { padding: .55rem .85rem !important; }
+      .cform textarea { height: 58px; }
+      #contact .section-label { text-align: left !important; }
+      .cform-card h3, .cform-card > p { text-align: left !important; }
+      .cform label { text-align: left !important; }
+      .cform button { padding: .8rem !important; }
+    }
+    /* Hero on computers: title on two lines, everything fits on the first screen */
+    @media (min-width: 901px) {
+      body .hero-content { width: 62%; padding-bottom: 2rem; }
+      body .hero-badge { margin-bottom: 1.1rem; }
+      body .hero-title { font-size: clamp(2.4rem, 3.7vw, 3.6rem); margin-bottom: 1rem; }
+      body .hero-sub { max-width: 520px; margin-bottom: 1.5rem; line-height: 1.7; }
+      body .hero-buttons { flex-wrap: nowrap; margin-bottom: 1.5rem; }
+      body .hero-stats { padding-top: 1.25rem; }
+      body .hero-bg, body .hero-overlay { top: var(--hero-top, 0px); height: calc(100% - var(--hero-top, 0px)); }
+      body .hero-bg { object-position: center 12%; }
+    }
+    @media (min-width: 901px) and (max-height: 760px) {
+      body .hero-title { font-size: clamp(2.2rem, 3.3vw, 3rem); }
+      body .hero-sub { font-size: .98rem; margin-bottom: 1.25rem; }
+    }
+    @media (min-width: 901px) and (max-height: 760px) {
+      body .svc-plus-item { flex-direction: row; gap: .9rem; padding: 1.15rem 1.3rem; }
+      body .svc-plus-text p { font-size: .86rem; line-height: 1.55; }
+      body .services-header { margin-bottom: 1.1rem; }
+    }
+    /* Computers: sections that fit fill the screen under the header, content centered */
+    @media (min-width: 901px) {
+      section.lc-fill { min-height: calc(100vh - var(--hdr, 96px)); display: flex !important; flex-direction: column; justify-content: center; }
+      section.lc-fill > * { width: 100%; }
+    }
+    /* Computers: gently snap each section into place under the header */
+    @media (min-width: 901px) {
+      html { scroll-padding-top: 96px; }
+    }
+    @media (max-width: 768px) { html { scroll-padding-top: 115px; } }
     body {
       font-family: var(--font-sans);
       background: var(--cream);
@@ -289,6 +408,19 @@
     }
     #site-header-wrapper.scrolled {
       box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+    }
+    /* Compact header once the visitor scrolls */
+    .nav-inner { transition: padding .3s ease; }
+    .logo-img { transition: height .3s ease; }
+    #site-header-wrapper.scrolled .nav-inner { padding: 0.75rem 0 0.2rem; }
+    #site-header-wrapper.scrolled nav#desktop-nav a { font-size: 0.85rem; padding-top: 0.35rem; padding-bottom: 0.35rem; }
+    nav#desktop-nav a { transition: font-size .3s ease, padding .3s ease, background .2s; }
+    #site-header-wrapper.scrolled .logo-img { height: 38px !important; }
+    @media (max-width: 768px) { #site-header-wrapper.scrolled .logo-img { height: 34px !important; } }
+    /* Laptop screens: tighter spacing so more of each section fits */
+    @media (min-width: 901px) and (max-height: 950px) {
+      section:not(.hero) { padding-top: 3.25rem !important; padding-bottom: 3.25rem !important; }
+      .section-title { font-size: clamp(2rem, 3.4vw, 2.9rem); margin-bottom: 1rem; }
     }
     header {
       background: rgba(250, 248, 243, 0.98);
@@ -1151,6 +1283,16 @@
       color: rgba(255,255,255,0.35);
     }
     .footer-bottom-links { display: flex; gap: 1.5rem; }
+    footer { padding-top: 3rem !important; }
+    .footer-grid { grid-template-columns: 1.6fr 1fr 1.1fr 1.4fr !important; padding-bottom: 2.25rem !important; }
+    .footer-badges { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.25rem; }
+    .footer-badges .footer-licensed { margin-top: 0; white-space: nowrap; font-size: .72rem; }
+    .footer-badges { flex-direction: column; align-items: flex-start; }
+    .footer-award-pill { text-decoration: none; }
+    .footer-award-pill::before { display: none; }
+    .footer-award-pill:hover { background: rgba(201,151,58,0.3); }
+    @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr !important; } .footer-brand { grid-column: span 2; } }
+    @media (max-width: 600px) { .footer-grid { grid-template-columns: 1fr !important; } .footer-brand { grid-column: auto; } }
     .footer-bottom-links a { color: rgba(255,255,255,0.35); transition: color 0.2s; }
     .footer-bottom-links a:hover { color: rgba(255,255,255,0.65); }
 
@@ -1601,33 +1743,33 @@
           <div class="section-label">About LumeraCare</div>
           <h2 class="section-title">More Than a Home,<br>We Are Family.</h2>
           <p class="section-body">
-            At LumeraCare AFH LLC, we believe every resident deserves to feel valued, respected, and cared for. Our home was founded by a Civil Engineer and Certified Nursing Assistant (CNA), alongside her husband, a Registered Nurse — bringing together expertise in safe, well-designed living spaces and hands-on medical care. Together, they built a home where every detail supports your loved one's comfort, dignity, and well-being.
+            Founded by a Civil Engineer and Certified Nursing Assistant (CNA) and her husband, a Registered Nurse, LumeraCare blends safe, thoughtfully designed living spaces with hands-on medical care — so every resident feels valued, respected, and truly at home.
           </p>
 
           <ul class="about-list">
             <li>
               <div class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
-              Licensed Adult Family Home — State of Washington
+              Licensed by Washington State
             </li>
             <li>
               <div class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
-              Individualized Care Plans for Each Resident
+              Individualized care plans
             </li>
             <li>
               <div class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
-              24/7 Care and Supervision — Always Present
+              24/7 care &amp; supervision
             </li>
             <li>
               <div class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
-              Nutritious Home-Cooked Meals & Snacks Daily
+              Home-cooked meals &amp; snacks
             </li>
             <li>
               <div class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
-              Assistance with Activities of Daily Living (ADLs)
+              Help with daily living (ADLs)
             </li>
             <li>
               <div class="check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
-              Housekeeping, Laundry & Home Maintenance
+              Housekeeping &amp; laundry
             </li>
           </ul>
 
@@ -1693,7 +1835,7 @@
     <div class="container">
       <div class="services-header">
         <div class="section-label">What We Offer</div>
-        <h2 class="section-title">Care That Feels Like Home,<br>Because It <em style="color:var(--gold);">Is.</em></h2>
+        <h2 class="section-title">Care That Feels Like Home, <br>Because It <em style="color:var(--gold);">Is.</em></h2>
         <p class="section-body">
           At LumeraCare AFH LLC, we go beyond routine care. Every service we provide is rooted in respect, warmth, and a genuine commitment to each resident's quality of life — in a real home, not a facility.
         </p>
@@ -1761,6 +1903,20 @@
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES (PAGE 2) ============ -->
+  <section class="services services-more" id="services-more">
+    <div class="container">
+      <div class="services-header">
+        <div class="section-label">What We Offer</div>
+        <h2 class="section-title">More Ways We Care for <em style="color:var(--gold);">Your Family</em></h2>
+      </div>
+
+      <div class="svc-plus-grid">
+
         <div class="svc-plus-item">
           <div class="svc-icon">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
@@ -1826,42 +1982,42 @@
   </section>
 
   <!-- ============ OUR SPECIALTIES ============ -->
-  <section style="padding:5rem 0;background:var(--white);" id="specialties">
+  <section class="spec-section" style="padding:5rem 0;background:var(--white);" id="specialties">
     <div class="container">
-      <div style="text-align:center;margin-bottom:3rem;">
+      <div class="spec-head" style="text-align:center;margin-bottom:3rem;">
         <div class="section-label">What We Specialize In</div>
         <h2 class="section-title">Our Specialties</h2>
-        <p style="color:var(--text-mid);font-size:1rem;max-width:560px;margin:0 auto;line-height:1.8;">
-          At LumeraCare, our caregivers are trained and experienced in supporting residents with complex and specialized care needs — delivered with patience, dignity, and heart.
+        <p class="spec-intro" style="color:var(--text-mid);font-size:1rem;max-width:560px;margin:0 auto;line-height:1.8;">
+          Trained, experienced caregivers for complex and specialized care needs — with patience, dignity, and heart.
         </p>
       </div>
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;">
 
         <div style="background:var(--white);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm);border:1px solid var(--beige);transition:transform 0.25s,box-shadow 0.25s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='var(--shadow-md)'" onmouseout="this.style.transform='';this.style.boxShadow='var(--shadow-sm)'">
-          <div style="aspect-ratio:4/3;overflow:hidden;">
+          <div class="spec-img" style="aspect-ratio:4/3;overflow:hidden;">
             <img loading="lazy" decoding="async" src="dementia.jpg" alt="Dementia Care" style="width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform 0.4s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform=''" />
           </div>
-          <div style="padding:1.75rem;">
+          <div class="spec-body" style="padding:1.75rem;">
             <h3 style="font-family:var(--font-heading);font-size:1.05rem;font-weight:700;color:var(--green-deep);margin-bottom:0.65rem;">Dementia & Memory Care</h3>
             <p style="font-size:0.88rem;color:var(--text-mid);line-height:1.7;">A calm, structured, and emotionally safe environment for residents living with dementia or Alzheimer's — using gentle redirection, consistent routines, and compassionate engagement.</p>
           </div>
         </div>
 
         <div style="background:var(--white);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm);border:1px solid var(--beige);transition:transform 0.25s,box-shadow 0.25s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='var(--shadow-md)'" onmouseout="this.style.transform='';this.style.boxShadow='var(--shadow-sm)'">
-          <div style="aspect-ratio:4/3;overflow:hidden;">
+          <div class="spec-img" style="aspect-ratio:4/3;overflow:hidden;">
             <img loading="lazy" decoding="async" src="mental-health.jpg" alt="Mental Health Support" style="width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform 0.4s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform=''" />
           </div>
-          <div style="padding:1.75rem;">
+          <div class="spec-body" style="padding:1.75rem;">
             <h3 style="font-family:var(--font-heading);font-size:1.05rem;font-weight:700;color:var(--green-deep);margin-bottom:0.65rem;">Mental Health Support</h3>
             <p style="font-size:0.88rem;color:var(--text-mid);line-height:1.7;">A stable, nurturing home environment with consistent routines, emotional support, and compassionate daily care for residents with mental health conditions.</p>
           </div>
         </div>
 
         <div style="background:var(--white);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm);border:1px solid var(--beige);transition:transform 0.25s,box-shadow 0.25s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='var(--shadow-md)'" onmouseout="this.style.transform='';this.style.boxShadow='var(--shadow-sm)'">
-          <div style="aspect-ratio:4/3;overflow:hidden;">
+          <div class="spec-img" style="aspect-ratio:4/3;overflow:hidden;">
             <img loading="lazy" decoding="async" src="developmental-disabilities.jpg" alt="Developmental Disabilities" style="width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform 0.4s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform=''" />
           </div>
-          <div style="padding:1.75rem;">
+          <div class="spec-body" style="padding:1.75rem;">
             <h3 style="font-family:var(--font-heading);font-size:1.05rem;font-weight:700;color:var(--green-deep);margin-bottom:0.65rem;">Developmental Disabilities</h3>
             <p style="font-size:0.88rem;color:var(--text-mid);line-height:1.7;">Individualized support promoting independence, dignity, and meaningful daily engagement for adults with developmental disabilities in a warm and inclusive home.</p>
           </div>
@@ -1877,7 +2033,7 @@
   <section class="gallery-strip" id="gallery">
     <div class="gallery-strip-label">
       <div class="section-label">Our Home</div>
-      <h2 class="section-title" style="text-align:center;">A Warm, Beautiful Space<br>for Your Loved One</h2>
+      <h2 class="section-title" style="text-align:center;">A Warm, Beautiful Space <br>for Your Loved One</h2>
     </div>
     <div class="gallery-grid">
       <div class="gallery-item">
@@ -1918,14 +2074,14 @@
   <!-- ============ CHRISTMAS AT LUMERACARE (shows Nov 25 - Jan 6) ============ -->
   <section class="xmas-section" id="christmas" hidden>
     <div class="section-label" style="text-align:center;">Christmas at LumeraCare</div>
-    <h2 class="section-title" style="text-align:center;">The Tree Is Up &amp;<br>Home Is Glowing</h2>
-    <p class="xmas-intro">Warm lights, velvet ribbons, and the people who make LumeraCare feel like family. From our home to yours, Merry Christmas.</p>
+    <h2 class="section-title xmas-title" style="text-align:center;">The Tree Is Up &amp; Home Is Glowing</h2>
+    <p class="xmas-intro">Warm lights, velvet ribbons, and the people who make LumeraCare feel like home.</p>
     <div class="xmas-grid">
       <div class="xmas-item"><img loading="lazy" decoding="async" src="christmas-tree.jpg" alt="LumeraCare's lit Christmas tree with velvet bows and ornaments" style="object-position:center 40%;" /></div>
       <div class="xmas-item"><img loading="lazy" decoding="async" src="christmas-family.jpg" alt="Celebrating Christmas by the tree at LumeraCare" style="object-position:center 20%;" /></div>
       <div class="xmas-item"><img loading="lazy" decoding="async" src="christmas-tree-caregiver.jpg" alt="Standing by the decorated Christmas tree at LumeraCare" style="object-position:center 15%;" /></div>
     </div>
-    <p class="xmas-verse">&ldquo;The light shines in the darkness.&rdquo;<span>John 1:5 &middot; Light. Care. Home.</span></p>
+    <p class="xmas-verse">&ldquo;The light shines in the darkness.&rdquo; <span>&mdash; John 1:5</span></p>
   </section>
 
 
@@ -1934,14 +2090,17 @@
     <div class="life-inner">
       <div class="life-text">
         <div class="section-label">Life at LumeraCare</div>
-        <h2 class="section-title">More Than Care.<br>Real Connection.</h2>
-        <p>Every day here is built around the people who live with us: shared smiles, quiet moments on the couch, and caregivers who know each resident by heart. This is what home feels like.</p>
-        <a href="#contact" class="btn btn-outline btn-tour" style="margin-top:1.75rem;display:inline-block;">Come Meet Our Family</a>
+        <h2 class="section-title">Sharing <em class="life-em">Smiles</em><br>With Our Residents</h2>
+        <p>Our residents are the heart of our home. Every day I get to share smiles, laughter, and quiet moments with them &mdash; the little joys that make a house feel like home.</p>
+        <p class="life-sign">&mdash; Graziela Lopez, Owner &amp; Provider</p>
+        <a href="#contact" class="btn btn-outline btn-tour" style="margin-top:1.75rem;display:inline-block;">Schedule a Visit</a>
+        <a class="life-ig" href="https://www.facebook.com/share/1HFpqj7ZWi/?mibextid=wwXIfr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg><span>See more moments on Facebook &rarr;</span></a>
       </div>
       <div class="life-photos">
-        <figure><img loading="lazy" decoding="async" src="life-together-1.jpg" alt="A LumeraCare caregiver and resident smiling together in the living room" /></figure>
-        <figure><img loading="lazy" decoding="async" src="life-together-2.jpg" alt="A caregiver and resident sharing a happy moment at LumeraCare" style="object-position:35% center;" /></figure>
-        <figure><img loading="lazy" decoding="async" src="christmas-selfie.jpg" alt="Owner and a resident smiling together by the Christmas tree" style="object-position:center 68%;" /></figure>
+        <figure class="pol p1"><span class="tape"></span><img loading="lazy" decoding="async" src="life-together-1.jpg" alt="A LumeraCare caregiver and resident smiling together in the living room" /><figcaption>Peace signs &amp; big smiles</figcaption></figure>
+        <figure class="pol p2"><span class="tape"></span><img loading="lazy" decoding="async" src="life-together-2.jpg" alt="A caregiver and resident sharing a happy moment at LumeraCare" style="object-position:35% center;" /><figcaption>Selfie time on the couch</figcaption></figure>
+        <figure class="pol p3"><span class="tape"></span><img loading="lazy" decoding="async" src="christmas-selfie.jpg" alt="Owner and a resident smiling together by the Christmas tree" style="object-position:center 68%;" /><figcaption>Christmas by the tree</figcaption></figure>
+        <span class="life-heart h1" aria-hidden="true">&#9829;</span><span class="life-heart h2" aria-hidden="true">&#9829;</span><span class="life-heart h3" aria-hidden="true">&#10022;</span>
       </div>
     </div>
   </section>
@@ -1954,7 +2113,7 @@
           <div class="section-label">The LumeraCare Difference</div>
           <h2 class="section-title">Peace of Mind for Families.<br>Dignity for Every Resident.</h2>
           <p class="why-intro">
-            Choosing a care home for someone you love is one of the most important decisions you'll ever make. At LumeraCare, we understand that weight — and we're honored to carry it with you.
+            Choosing a care home for someone you love is one of life's biggest decisions. We're honored to carry it with you.
           </p>
           <div class="why-points">
             <div class="why-point">
@@ -2037,7 +2196,7 @@
     <div class="container">
       <div class="testimonials-header">
         <div class="section-label">What Families Are Saying</div>
-        <h2 class="section-title">Trusted by Families,<br>Loved Like Home.</h2>
+        <h2 class="section-title">Trusted by Families, <br>Loved Like Home.</h2>
         <div class="reviews-summary">
           <div class="reviews-g" aria-hidden="true">
             <svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.3l7.9 6.2C12.4 13.7 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.8c4.3-4 6.9-9.9 6.9-17.2z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.2C.9 16.6 0 20.2 0 24s.9 7.4 2.6 10.8l7.9-6.2z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.8c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.2-13.5-10l-7.9 6.2C6.6 42.6 14.6 48 24 48z"/></svg>
@@ -2218,7 +2377,7 @@
             We'd love to welcome your family to LumeraCare. Call us, schedule a tour, or fill out the form and we'll get back to you shortly.
           </p>
 
-          <div style="display:flex;flex-direction:column;gap:1rem;margin-bottom:2rem;">
+          <div class="cta-btns" style="display:flex;flex-direction:column;gap:1rem;margin-bottom:2rem;">
             <a href="tel:2062910915" class="btn btn-primary" style="justify-content:flex-start;width:fit-content;">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 14 19.79 19.79 0 0 1 1.61 5.18 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.54a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               Call (206) 291-0915
@@ -2229,6 +2388,12 @@
             </a>
           </div>
 
+          <div class="cta-social">
+            <span class="cta-social-label">Find us:</span>
+            <a href="https://www.facebook.com/share/1HFpqj7ZWi/?mibextid=wwXIfr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg> Facebook</a>
+            <a href="https://www.instagram.com/lumeracareafhllc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> Instagram</a>
+            <a href="https://maps.google.com/?cid=16848809329576050554" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Get directions</a>
+          </div>
           <div class="pay-note">
             <div class="pay-note-label">Payment Options</div>
             <div class="pay-chips">
@@ -2244,11 +2409,11 @@
         </div>
 
         <!-- Right: Contact form -->
-        <div style="background:var(--white);border-radius:var(--radius-lg);padding:2.5rem;box-shadow:var(--shadow-md);border:1px solid var(--beige);">
+        <div class="cform-card" style="background:var(--white);border-radius:var(--radius-lg);padding:2.5rem;box-shadow:var(--shadow-md);border:1px solid var(--beige);">
           <h3 style="font-family:var(--font-serif);font-size:1.6rem;color:var(--green-deep);margin-bottom:0.4rem;">Send Us a Message</h3>
           <p style="font-size:0.88rem;color:var(--text-light);margin-bottom:1.75rem;">We'll respond within 24 hours.</p>
 
-          <form action="https://formspree.io/f/xbdejlaq" method="POST" style="display:flex;flex-direction:column;gap:1.1rem;">
+          <form class="cform" action="https://formspree.io/f/xbdejlaq" method="POST" style="display:flex;flex-direction:column;gap:1.1rem;">
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
               <div>
                 <label style="font-family:var(--font-heading);font-size:0.78rem;font-weight:600;color:var(--green-deep);letter-spacing:0.05em;text-transform:uppercase;display:block;margin-bottom:0.4rem;">First Name</label>
@@ -2310,98 +2475,51 @@
   </section>
 
   <!-- ============ FOOTER ============ -->
-  <footer>
+<footer class="lc-foot">
     <div class="container">
-      <div class="footer-grid">
+      <div class="lf-grid">
 
-        <!-- Brand col -->
-        <div class="footer-brand">
-          <img loading="lazy" decoding="async" src="lumeracare-logo.png" alt="LumeraCare Adult Family Home" style="height:70px; width:auto; display:block; margin-bottom:1rem; filter: brightness(0) invert(1); opacity:0.45;" />
-          <div class="footer-tagline">Light. Care. Home.</div>
-          <p class="footer-desc">
-            Providing compassionate, personalized care in a warm residential home setting — where your loved one is safe, comfortable, and truly at home.
-          </p>
-          <div class="footer-contact">
-            <div class="footer-contact-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 14 19.79 19.79 0 0 1 1.61 5.18 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.54a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              (206) 291-0915
-            </div>
-            <div class="footer-contact-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              info@lumeracareafh.com
-            </div>
-            <div class="footer-contact-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <a href="https://maps.google.com/?cid=16848809329576050554" target="_blank" style="color:rgba(255,255,255,0.65);text-decoration:none;">753 Hilltop Ave, Kent, WA 98031</a>
-            </div>
-          </div>
-          <div class="footer-licensed">Licensed Adult Family Home · WA State</div>
-          <div class="footer-award" style="margin-top:0.9rem;font-size:0.8rem;line-height:1.5;color:rgba(255,255,255,0.6);">
-            &#9733; Featured in <a href="https://assistedlivingmagazine.com/assisted-living/lumeracare-adult-family-home/" target="_blank" rel="noopener" style="color:var(--gold-light);text-decoration:underline;">Assisted Living Magazine &mdash; 2026 Excellence in Senior Care</a>
+        <div class="lf-col lf-brand">
+          <img loading="lazy" decoding="async" src="lumeracare-logo.png" alt="LumeraCare Adult Family Home" class="lf-logo" />
+          <div class="lf-tagline">Light. Care. Home.</div>
+          <div class="lf-badges">
+            <div class="lf-badge">Licensed Adult Family Home &middot; WA State</div>
+            <a class="lf-badge lf-badge-link" href="https://assistedlivingmagazine.com/assisted-living/lumeracare-adult-family-home/" target="_blank" rel="noopener">&#9733;&nbsp; Featured in Assisted Living Magazine</a>
           </div>
         </div>
 
-        <!-- Quick links -->
-        <div>
-          <div class="footer-col-title">Quick Links</div>
-          <ul class="footer-links">
-            <li><a href="#">Home</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#specialties">Our Specialties</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#gallery">Gallery</a></li>
-            <li><a href="#contact">Contact Us</a></li>
-          </ul>
-        </div>
-
-        <!-- Our Specialties -->
-        <div>
-          <div class="footer-col-title">Our Specialties</div>
-          <ul class="footer-links">
-            <li><a href="#specialties">Dementia & Memory Care</a></li>
+        <div class="lf-col">
+          <h4 class="lf-title">Our Care</h4>
+          <ul class="lf-list">
+            <li><a href="#specialties">Dementia &amp; Memory Care</a></li>
             <li><a href="#specialties">Mental Health Support</a></li>
             <li><a href="#specialties">Developmental Disabilities</a></li>
             <li><a href="#services">24/7 Personalized Care</a></li>
-            <li><a href="#services">Medication Management</a></li>
             <li><a href="#services">Respite Care</a></li>
           </ul>
         </div>
 
-        <!-- Connect -->
-        <div>
-          <div class="footer-col-title">Tour Hours</div>
-          <div style="font-size:0.85rem;color:rgba(255,255,255,0.6);margin-bottom:0.3rem;">Monday – Sunday</div>
-          <div style="font-size:0.85rem;color:rgba(255,255,255,0.6);margin-bottom:1.75rem;">8:00 AM – 6:00 PM</div>
-          <div class="footer-col-title">Follow Us</div>
-          <div class="footer-social" style="margin-top:0;">
-            <!-- Facebook -->
-            <a href="https://www.facebook.com/share/1HFpqj7ZWi/?mibextid=wwXIfr" target="_blank" title="Facebook">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-            </a>
-            <!-- Instagram -->
-            <a href="https://www.instagram.com/lumeracareafhllc" target="_blank" title="Instagram">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </a>
-            <!-- Google Maps -->
-            <a href="https://maps.google.com/?cid=16848809329576050554" target="_blank" title="Google Reviews &amp; Directions">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </a>
-          </div>
+        <div class="lf-col">
+          <h4 class="lf-title">Get in Touch</h4>
+          <ul class="lf-contact">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 14 19.79 19.79 0 0 1 1.61 5.18 2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.54a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:2062910915">(206) 291-0915</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:info@lumeracareafh.com">info@lumeracareafh.com</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><a href="https://maps.google.com/?cid=16848809329576050554" target="_blank" rel="noopener">753 Hilltop Ave, Kent, WA 98031</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Tours: Monday&ndash;Sunday, 8 AM&ndash;6 PM</span></li>
+          </ul>
+          <div class="lf-follow"><span class="lf-follow-label">Follow us</span><div class="lf-social"><a href="https://www.facebook.com/share/1HFpqj7ZWi/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.instagram.com/lumeracareafhllc" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a><a href="https://maps.google.com/?cid=16848809329576050554" target="_blank" rel="noopener" aria-label="Directions &amp; Google reviews" title="Directions &amp; Google reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></a></div></div>
         </div>
 
       </div>
 
-      <div class="footer-bottom">
-        <div>© 2026 LumeraCare AFH LLC. All rights reserved.</div>
-        <div class="footer-bottom-links">
-          <a href="policies.html#privacy">Privacy Policy</a>
-          <a href="policies.html#terms">Terms of Use</a>
-          <a href="policies.html#accessibility">Accessibility</a>
+      <div class="lf-bottom">
+        <div>&copy; 2026 LumeraCare AFH LLC. All rights reserved.</div>
+        <div class="lf-legal">
+          <a href="policies.html#privacy">Privacy Policy</a><span aria-hidden="true">|</span><a href="policies.html#terms">Terms of Use</a><span aria-hidden="true">|</span><a href="policies.html#accessibility">Accessibility</a>
         </div>
       </div>
     </div>
   </footer>
-
   <script>
     const siteWrapper = document.getElementById('site-header-wrapper');
     const header = document.querySelector('header');
@@ -2572,13 +2690,43 @@
   .xmas-verse{text-align:center;margin-top:2.5rem;font-family:var(--font-serif);font-style:italic;font-size:1.35rem;color:var(--green-deep)}
   .xmas-verse span{display:block;font-family:var(--font-sans);font-style:normal;font-size:.85rem;color:var(--text-light);margin-top:.35rem}
   @media (max-width:700px){.xmas-grid{grid-template-columns:1fr;max-width:420px}}
+  .xmas-verse span{display:inline;font-family:var(--font-sans);font-style:normal;font-size:.85rem;color:var(--text-light)}
+  @media (min-width:901px){
+    .xmas-section{padding:2rem 0 !important}
+    .xmas-title{font-size:clamp(2rem,3vw,2.7rem) !important;margin-bottom:.5rem !important;white-space:nowrap}
+    .xmas-intro{margin:.25rem auto 1.25rem;max-width:none}
+    .xmas-grid{display:flex;justify-content:center;gap:18px}
+    .xmas-item{height:clamp(220px, calc(100vh - 385px), 540px);aspect-ratio:3/4;flex:none}
+    .xmas-verse{margin-top:1rem;font-size:1.15rem}
+  }
 
   .life-section{padding:5rem 0;background:var(--white)}
-  .life-inner{max-width:1180px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:1fr 1.6fr;gap:3rem;align-items:center}
+  .life-inner{max-width:1240px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:.85fr 1.9fr;gap:3rem;align-items:center}
   .life-text p{color:var(--text-mid);line-height:1.75;font-size:1.05rem;margin-top:1rem}
-  .life-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .life-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:center}
   .life-photos figure{margin:0;border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-md);aspect-ratio:3/4}
-  .life-photos figure:nth-child(2){margin-top:2.5rem}
+
+  /* Life at LumeraCare: scrapbook / polaroid look */
+  .life-section{background:radial-gradient(ellipse at 75% 40%, rgba(221,185,104,.18) 0%, transparent 55%), linear-gradient(180deg,#FBF8F1 0%, var(--ivory) 100%) !important}
+  .life-em{font-style:italic;color:var(--gold);font-weight:600}
+  .life-photos{position:relative;display:grid !important;grid-template-columns:repeat(3,1fr);gap:22px !important;align-items:center;padding:12px 8px}
+  .life-photos figure.pol{margin:0 !important;background:#fff;padding:10px 10px 0;border-radius:6px !important;box-shadow:0 10px 28px rgba(77,95,42,.18) !important;aspect-ratio:auto !important;overflow:visible !important;position:relative;transition:transform .35s ease, box-shadow .35s ease}
+  .life-photos figure.pol img{aspect-ratio:3/4;height:auto !important;border-radius:3px;display:block;width:100%;object-fit:cover}
+  .life-photos figure.pol:hover{transform:rotate(0) translateY(-6px) scale(1.03) !important;box-shadow:0 18px 40px rgba(77,95,42,.25) !important;z-index:3}
+  .life-photos figure.pol:hover img{transform:none !important}
+  .life-photos .p1{transform:rotate(-4deg)}
+  .life-photos .p2{transform:rotate(2.5deg) translateY(14px)}
+  .life-photos .p3{transform:rotate(-2deg)}
+  .life-photos figcaption{font-family:var(--font-serif);font-style:italic;font-size:1.05rem;color:var(--green-deep);text-align:center;padding:.55rem .25rem .7rem;line-height:1.2}
+  .life-photos .tape{position:absolute;top:-11px;left:50%;width:78px;height:22px;transform:translateX(-50%) rotate(-3deg);background:rgba(221,185,104,.55);border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.08);z-index:2}
+  .life-photos .p2 .tape{background:rgba(168,184,138,.6);transform:translateX(-50%) rotate(4deg)}
+  .life-photos .p3 .tape{background:rgba(201,84,92,.35)}
+  .life-heart{position:absolute;color:var(--gold-light);pointer-events:none;font-size:1.3rem;opacity:.8}
+  .life-heart.h1{top:-14px;left:31%;color:#C9545C;opacity:.55}
+  .life-heart.h2{bottom:-6px;right:30%;font-size:1rem}
+  .life-heart.h3{top:2px;right:-4px;font-size:1.1rem}
+  @media (max-width:600px){.life-photos{grid-template-columns:1fr 1fr !important}.life-photos .p3{grid-column:span 2;width:70%;justify-self:center}.life-photos figure.pol:nth-child(3){aspect-ratio:auto !important}}
+  .life-sign{font-family:var(--font-serif);font-style:italic;font-size:1.1rem !important;color:var(--green-deep) !important;margin-top:.75rem !important}
   .life-photos img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
   .life-photos figure:hover img{transform:scale(1.04)}
   @media (max-width:900px){.life-inner{grid-template-columns:1fr;gap:2rem}.life-text{text-align:center}}
@@ -2651,5 +2799,220 @@
 </script>
 <!-- ===== End Christmas Decorations ===== -->
 
+<script>
+/* Soft section snap (computers only): when scrolling stops near the top of a section
+   that fits fully on screen, glide so the whole section shows under the header.
+   Sections taller than the screen are left alone. */
+(function(){
+  var timer=null, snapping=false;
+  function hdr(){ var h=document.getElementById('site-header-wrapper'); return h ? h.getBoundingClientRect().bottom : 0; }
+  window.addEventListener('scroll', function(){
+    if (snapping) return;
+    clearTimeout(timer);
+    timer = setTimeout(function(){
+      if (window.innerWidth <= 900 || window.scrollY < 40) return;
+      var top = hdr(), avail = window.innerHeight - top, range = window.innerHeight * 0.3, best = null;
+      document.querySelectorAll('section').forEach(function(sec){
+        if (sec.hidden || sec.classList.contains('hero')) return;
+        if (sec.offsetHeight > avail + 2) return;            /* too tall to fit: don't force it */
+        var d = sec.getBoundingClientRect().top - top;
+        if (Math.abs(d) < range && Math.abs(d) > 4 && (best === null || Math.abs(d) < Math.abs(best))) best = d;
+      });
+      if (best === null) return;
+      snapping = true;
+      window.scrollBy({ top: best, behavior: 'smooth' });
+      setTimeout(function(){ snapping = false; }, 700);
+    }, 160);
+  }, { passive: true });
+})();
+</script>
+<script>
+/* Mark sections that fit on screen so they fill it, and keep --hdr = compact header height */
+(function(){
+  function hdrH(){ var h=document.getElementById('site-header-wrapper'); return h ? h.getBoundingClientRect().bottom : 96; }
+  function update(){
+    if (window.innerWidth <= 900) { document.querySelectorAll('section.lc-fill').forEach(function(s){s.classList.remove('lc-fill');}); return; }
+    var w=document.getElementById('site-header-wrapper');
+    if (w && w.classList.contains('scrolled')) document.documentElement.style.setProperty('--hdr', Math.round(hdrH())+'px');
+    var avail = window.innerHeight - (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hdr'))||96);
+    document.querySelectorAll('section').forEach(function(sec){
+      if (sec.classList.contains('hero') || sec.hidden) return;
+      var had = sec.classList.contains('lc-fill');
+      if (had && !full) return;
+      if (had) sec.classList.remove('lc-fill');
+      if (sec.offsetHeight <= avail + 2) sec.classList.add('lc-fill');
+    });
+  }
+  var full=true;
+  window.addEventListener('load', function(){ setTimeout(function(){ full=true; update(); }, 300); });
+  window.addEventListener('resize', function(){ full=true; update(); });
+  var done=false; window.addEventListener('scroll', function(){
+    var w=document.getElementById('site-header-wrapper');
+    if (!done && w && w.classList.contains('scrolled')) { done=true; setTimeout(function(){ full=true; update(); }, 350); }
+  }, {passive:true});
+})();
+</script>
+<script>
+/* Christmas card: show only after the hero, hide again at the footer */
+(function(){
+  function upd(){ var c=document.querySelector('.lc-tree-card'), f=document.querySelector('footer'); if(!c) return;
+    var show = window.scrollY > window.innerHeight*0.6 && (!f || f.getBoundingClientRect().top > window.innerHeight - 40);
+    c.style.display = show ? '' : 'none'; }
+  window.addEventListener('scroll', upd, {passive:true}); window.addEventListener('load', upd); setTimeout(upd, 50);
+})();
+</script>
+<script>
+/* Start the hero photo below the (full-size) header so no faces are hidden */
+(function(){
+  function set(){ var w=document.getElementById('site-header-wrapper'); if(!w) return;
+    if (window.innerWidth <= 900) { document.documentElement.style.setProperty('--hero-top','0px'); return; }
+    if (window.scrollY < 10) document.documentElement.style.setProperty('--hero-top', w.offsetHeight + 'px'); }
+  window.addEventListener('load', set); window.addEventListener('resize', set); set();
+})();
+</script>
+<style>
+  /* Gallery: click-to-enlarge */
+  .gallery-item { cursor: zoom-in; }
+  .gallery-item::after { content: "\2922  Click to view"; position: absolute; left: 50%; bottom: 14px; transform: translate(-50%, 8px); background: rgba(30,39,16,.72); color: #fff; font-family: var(--font-heading); font-size: .75rem; font-weight: 600; letter-spacing: .04em; padding: .4rem .8rem; border-radius: 50px; opacity: 0; transition: opacity .25s, transform .25s; pointer-events: none; white-space: nowrap; }
+  .gallery-item:hover::after { opacity: 1; transform: translate(-50%, 0); }
+  .lc-lb { position: fixed; inset: 0; z-index: 100000; background: rgba(18,22,10,.92); display: none; align-items: center; justify-content: center; flex-direction: column; padding: 3rem 4.5rem; }
+  .lc-lb.open { display: flex; animation: lcFade .25s ease; }
+  @keyframes lcFade { from { opacity: 0 } to { opacity: 1 } }
+  .lc-lb img { max-width: 100%; max-height: calc(100vh - 9rem); border-radius: 14px; box-shadow: 0 20px 60px rgba(0,0,0,.5); object-fit: contain; }
+  .lc-lb-cap { margin-top: 1rem; color: #fff; font-family: var(--font-serif); font-size: 1.35rem; text-align: center; }
+  .lc-lb-cap span { display: block; font-family: var(--font-sans); font-size: .8rem; color: rgba(255,255,255,.55); margin-top: .2rem; }
+  .lc-lb button { position: absolute; background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.25); width: 48px; height: 48px; border-radius: 50%; font-size: 1.4rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .2s; }
+  .lc-lb button:hover { background: var(--gold); border-color: var(--gold); }
+  .lc-lb .lb-close { top: 1.25rem; right: 1.25rem; }
+  .lc-lb .lb-prev { left: 1.25rem; top: 50%; transform: translateY(-50%); }
+  .lc-lb .lb-next { right: 1.25rem; top: 50%; transform: translateY(-50%); }
+  @media (max-width: 600px) { .lc-lb { padding: 3.5rem .75rem 5rem; } .lc-lb .lb-prev, .lc-lb .lb-next { top: auto; bottom: 1.25rem; transform: none; } .lc-lb .lb-prev { left: 30%; } .lc-lb .lb-next { right: 30%; } }
+</style>
+<div class="lc-lb" id="lcLightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-close" aria-label="Close">&times;</button>
+  <button class="lb-prev" aria-label="Previous photo">&#8249;</button>
+  <img alt="" />
+  <div class="lc-lb-cap"></div>
+  <button class="lb-next" aria-label="Next photo">&#8250;</button>
+</div>
+<script>
+(function(){
+  var lb=document.getElementById('lcLightbox'); if(!lb) return;
+  var items=[].slice.call(document.querySelectorAll('#gallery .gallery-item img'));
+  var img=lb.querySelector('img'), cap=lb.querySelector('.lc-lb-cap'), i=0;
+  function name(a){ return (a||'').replace(/^LumeraCare\s*/i,'').replace(/\s*\d+$/,'').replace(/^./,function(c){return c.toUpperCase();}); }
+  function show(n){ i=(n+items.length)%items.length; img.src=items[i].src; img.alt=items[i].alt; cap.innerHTML=name(items[i].alt)+'<span>'+(i+1)+' of '+items.length+'</span>'; }
+  function open(n){ show(n); lb.classList.add('open'); document.body.style.overflow='hidden'; }
+  function close(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+  items.forEach(function(el,n){ el.parentNode.addEventListener('click', function(){ open(n); }); });
+  lb.querySelector('.lb-close').onclick=close;
+  lb.querySelector('.lb-prev').onclick=function(e){ e.stopPropagation(); show(i-1); };
+  lb.querySelector('.lb-next').onclick=function(e){ e.stopPropagation(); show(i+1); };
+  lb.addEventListener('click', function(e){ if(e.target===lb) close(); });
+  document.addEventListener('keydown', function(e){ if(!lb.classList.contains('open')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') show(i-1); if(e.key==='ArrowRight') show(i+1); });
+  var sx=null; lb.addEventListener('touchstart',function(e){ sx=e.touches[0].clientX; },{passive:true});
+  lb.addEventListener('touchend',function(e){ if(sx===null) return; var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>40) show(i+(dx<0?1:-1)); sx=null; });
+})();
+</script>
+<style>
+  /* Footer: brand / our care / get in touch */
+  footer.lc-foot { background: #1e2710; color: rgba(255,255,255,.82); padding: 4rem 0 0 !important; }
+  .lc-foot a { color: rgba(255,255,255,.82); text-decoration: none; transition: color .2s; }
+  .lc-foot a:hover { color: var(--gold-light); }
+  .lf-grid { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr; gap: 3.5rem; padding-bottom: 3rem; }
+  .lf-logo { display: block; height: 48px; width: auto; filter: brightness(0) invert(0.93) sepia(0.2) brightness(0.92); } /* warm ivory ~#E8E4D7 */
+  .lf-tagline { font-family: var(--font-serif); font-style: italic; font-size: 1.2rem; color: #D9BE7E; margin: 1rem 0 1.4rem; letter-spacing: .01em; }
+  .lf-desc { font-size: .93rem; line-height: 1.75; color: rgba(255,255,255,.78); max-width: 340px; margin: 0 0 1.4rem; }
+  .lf-badge { display: inline-flex; align-items: center; gap: .55rem; padding: .45rem 1rem; border: 1px solid rgba(221,185,104,.45); border-radius: 50px; background: rgba(201,151,58,.12); color: var(--gold-light); font-family: var(--font-heading); font-size: .74rem; font-weight: 600; letter-spacing: .06em; }
+  .lf-badge::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+  .lf-badges { display: inline-flex; flex-direction: column; align-items: stretch; gap: .6rem; }
+  @media (min-width: 961px) { .lf-grid { grid-template-columns: 1.25fr 1fr 1.25fr; } }
+  .lf-badge { white-space: nowrap; }
+  .lc-foot a.lf-badge-link { color: var(--gold-light); }
+  .lf-badge-link::before { display: none; }
+  .lc-foot a.lf-badge-link:hover { background: rgba(201,151,58,.25); color: #fff; }
+  .lf-title { font-family: var(--font-heading); font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-light); margin: .35rem 0 1.4rem; padding-bottom: .75rem; position: relative; }
+  .lf-title::after { content: ''; position: absolute; left: 0; bottom: 0; width: 28px; height: 2px; background: var(--gold); border-radius: 2px; }
+  .lf-list, .lf-contact { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .85rem; font-size: .93rem; }
+  .lf-contact li { display: flex; align-items: flex-start; gap: .7rem; line-height: 1.5; }
+  .lf-contact svg { width: 16px; height: 16px; color: var(--gold-light); flex-shrink: 0; margin-top: .15rem; }
+  .lf-social { display: flex; gap: .7rem; margin-top: 1.5rem; }
+  .lf-social a { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(221,185,104,.4); display: flex; align-items: center; justify-content: center; color: var(--gold-light); }
+  .lf-social a:hover { background: var(--gold); border-color: var(--gold); color: #fff; }
+  .lf-social svg { width: 17px; height: 17px; }
+  .lf-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem 1.5rem; padding: 1.4rem 0; border-top: 1px solid rgba(255,255,255,.12); font-size: .8rem; color: rgba(255,255,255,.6); }
+  .lf-legal { display: flex; align-items: center; gap: .75rem; }
+  .lf-legal a { color: rgba(255,255,255,.65); font-size: .8rem; }
+  @media (max-width: 600px) { .lf-legal { flex-wrap: wrap; justify-content: center; } }
+  .lf-legal span { color: rgba(255,255,255,.25); }
+  @media (max-width: 960px) {
+    .lf-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+    .lf-brand { grid-column: span 2; }
+    .lf-desc { max-width: 520px; }
+  }
+  @media (max-width: 600px) {
+    footer.lc-foot { padding-top: 3rem !important; }
+    .lf-grid { grid-template-columns: 1fr; gap: 2.25rem; text-align: center; padding-bottom: 2.25rem; }
+    .lf-brand { grid-column: auto; }
+    .lf-logo { margin: 0 auto; height: 42px; }
+    .lf-badges { align-items: stretch; }
+    .lf-desc { margin-left: auto; margin-right: auto; }
+    .lf-title::after { left: 50%; transform: translateX(-50%); }
+    .lf-contact li { justify-content: center; }
+    .lf-social { justify-content: center; }
+    .lf-bottom { flex-direction: column; text-align: center; }
+  }
+</style>
+<style>
+  /* Footer: compact spacing */
+  footer.lc-foot { padding-top: 2.5rem !important; }
+  .lf-grid { padding-bottom: 1.75rem !important; gap: 2.5rem; }
+  .lf-logo { height: 42px; }
+  .lf-tagline { margin: .6rem 0 .9rem !important; font-size: 1.1rem; }
+  .lf-badges { gap: .45rem; }
+  .lf-badge { padding: .35rem .9rem; font-size: .7rem; }
+  .lf-title { margin: .2rem 0 .9rem; padding-bottom: .55rem; }
+  .lf-list, .lf-contact { gap: .5rem; font-size: .9rem; }
+  .lf-social { margin-top: .9rem; }
+  .lf-social a { width: 34px; height: 34px; }
+  .lf-social svg { width: 15px; height: 15px; }
+  .lf-bottom { padding: 1rem 0; }
+  @media (max-width: 600px) { footer.lc-foot { padding-top: 2rem !important; } .lf-grid { gap: 1.75rem; padding-bottom: 1.5rem !important; } .lf-logo { height: 38px; } }
+</style>
+<style>
+  .lf-social-pills { flex-direction: column; align-items: flex-start; gap: .45rem !important; }
+  .lc-foot .lf-social-pills a { width: auto !important; height: auto !important; border-radius: 50px; padding: .4rem .9rem .4rem .7rem; gap: .5rem; font-size: .8rem; font-family: var(--font-heading); font-weight: 600; color: var(--gold-light); background: rgba(201,151,58,.1); }
+  .lc-foot .lf-social-pills a:hover { background: var(--gold); color: #fff; }
+  @media (min-width: 901px) { body .life-text .section-title { font-size: clamp(2rem, 2.9vw, 2.6rem); } }
+  .life-ig { display: flex; width: fit-content; align-items: center; gap: .5rem; margin-top: 1rem; font-family: var(--font-heading); font-weight: 600; font-size: .9rem; color: var(--gold); text-decoration: none; }
+  .life-ig svg { width: 18px; height: 18px; }
+  .life-ig:hover { color: var(--green-deep); }
+  .cta-social { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .6rem; margin: 0 0 1.25rem; }
+  .cta-social-label { font-family: var(--font-heading); font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-right: .25rem; }
+  .cta-social a { display: inline-flex; align-items: center; gap: .4rem; padding: .45rem .9rem; border-radius: 50px; border: 1.5px solid var(--beige-dark); background: var(--white); color: var(--green-deep); font-family: var(--font-heading); font-weight: 600; font-size: .82rem; text-decoration: none; transition: all .2s; }
+  .cta-social a:hover { background: var(--green-deep); color: #fff; border-color: var(--green-deep); }
+  .cta-social svg { width: 15px; height: 15px; }
+</style>
+<style>
+  /* Reviews: grow with screen height so the section fills the screen instead of floating */
+  @media (min-width: 901px) {
+    body section.testimonials { padding-top: clamp(1.25rem, 3vh, 2.5rem) !important; padding-bottom: clamp(1.25rem, 3vh, 2.5rem) !important; }
+    body .testimonials-header { margin-bottom: clamp(.8rem, 4vh, 3rem) !important; }
+    body .testimonials-header .section-title { font-size: clamp(2rem, 5.2vh, 3.4rem) !important; margin-bottom: clamp(.6rem, 2vh, 1.4rem) !important; }
+    body .reviews-track .testi-card { padding: clamp(1.3rem, 3.2vh, 2.4rem) clamp(1.5rem, 3vh, 2.4rem) !important; }
+    body .testi-text { font-size: clamp(.95rem, 2.15vh, 1.3rem) !important; -webkit-line-clamp: 7 !important; }
+    body .testi-stars { margin-bottom: clamp(.6rem, 1.6vh, 1.1rem) !important; }
+    body .reviews-nav { margin-top: clamp(.5rem, 4vh, 2.75rem) !important; }
+  }
+  @media (min-width: 901px) and (max-height: 700px) { body .testi-text { -webkit-line-clamp: 5 !important; } body section.testimonials { padding-top: .9rem !important; padding-bottom: .9rem !important; } body .testimonials-header { margin-bottom: .75rem !important; } body .reviews-nav { margin-top: .5rem !important; } }
+</style>
+<style>
+  .lf-follow { display: flex; align-items: center; gap: .9rem; margin-top: 1.1rem; }
+  .lf-follow-label { font-family: var(--font-heading); font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-light); }
+  .lf-follow .lf-social { margin-top: 0 !important; }
+  .lc-foot a:focus { outline: none; }
+  .lc-foot a:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 3px; }
+  @media (max-width: 600px) { .lf-follow { justify-content: center; } }
+</style>
 </body>
 </html>
